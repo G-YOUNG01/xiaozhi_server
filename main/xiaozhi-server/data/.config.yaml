@@ -17,11 +17,11 @@ server:
   # 所以如果你使用docker部署时，将vision_explain设置成局域网地址
   # 如果你使用公网部署时，将vision_explain设置成公网地址
   # websocket: ws://192.168.1.100:8000/xiaozhi/v1/
-  vision_explain: http://192.168.2.120:8003/mcp/vision/explain
+  vision_explain: http://115.190.7.62:8003/mcp/vision/explain
   # redis 配置
   redis:
     enabled: true       # 【重要】将这里设置为 true 来启用消息发布功能
-    host: '192.168.2.120'   # Redis 服务器地址
+    host: '115.190.7.62'   # Redis 服务器地址
     port: 6379          # Redis 端口
     password: ''        # 如果有密码，在这里填写
     db: 1               # 为 xiaozhi-server 指定使用 1
